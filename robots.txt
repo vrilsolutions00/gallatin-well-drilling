@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vrilsolutions00.github.io/gallatin-well-drilling/sitemap.xml

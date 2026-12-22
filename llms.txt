@@ -1,0 +1,39 @@
+# Gallatin Well Drilling
+
+> Independent local quote-matching service connecting homeowners, farms, and builders in Gallatin and Sumner County, Tennessee with licensed, insured Tennessee water well drillers and pump specialists.
+
+## Contact & Quote Requests
+- Phone (Call or Text): (615) 682-1684
+- Free Online Quote Form: https://vrilsolutions00.github.io/gallatin-well-drilling/quote.html (also available at root once gallatinwelldrilling.com is attached)
+- Service Model: Free, no-obligation quote matching with TDEC-licensed Tennessee water well contractors.
+
+## Core Services Covered
+- New residential, farm, and commercial water well drilling
+- Submersible well pump repair, replacement, and pressure tank service
+- Low-yield well rehabilitation, hydro-fracturing evaluation, and well deepening
+- Well inspections, flow/yield testing, and water quality filtration referrals
+- Geothermal and agricultural irrigation wells
+
+## Service Area (Sumner & Trousdale Counties, TN)
+Gallatin (37066), Hendersonville (37075), Portland (37148), White House (37188), Castalian Springs (37031), Bethpage (37022), Cottontown (37048), Westmoreland (37186), Mitchellville (37119), and Hartsville (37074).
+
+## Local Sumner County Well Data (TDEC Public Records)
+- Official TDEC Well Logs in Sumner County: 3,478 recorded wells (384 drilled since 2016)
+- Median Drilled Depth: 98 ft across all historical records; 155 ft median since 2016
+- Gallatin (37066) Median Depth: 160 ft (379 recorded wells)
+- Median Static Water Level: 35 ft below surface (middle half: 25–50 ft)
+- Median Tested Yield: 6 gpm (middle half: 3–10 gpm; typical home uses 5–10 gpm)
+- Geology: Middle Tennessee limestone bedrock (30.8% of Sumner County has shallow bedrock <=4 ft)
+
+## Typical 2026 Cost Factors (Published TN Estimates)
+- Drilling and casing alone (at ~155 ft recent local median): roughly $3,875 to $10,075 ($25–$65/ft typical range)
+- Complete turnkey water well system (drilling, casing, submersible pump, pressure tank, trenching, hookup): roughly $9,300 to $15,500 in Sumner County (up to ~$22,000 statewide for deeper rock wells or high-capacity systems)
+- Permitting: Tennessee Code § 69-10-111 requires a Notice of Intent to Drill filed with TDEC prior to drilling, followed by a Well Driller's Report (§ 69-10-103). Licensed Tennessee drillers typically handle filing on the homeowner's behalf.
+
+## Key Pages
+- Home: /
+- Services: /services.html
+- 2026 Cost Guide: /cost-guide.html
+- Service Areas: /service-areas.html
+- FAQ: /faq.html
+- Request a Free Quote: /quote.html
